@@ -18,8 +18,8 @@ But retraining a LLM is expensive and requires significant time, compute, and ex
 __Challenge:__ How do we make an LLM smart about specific details without constantly retraining it?<br>
 __Answer:__ Retrieval-Augmented Generation (RAG), We simply store all the specific knowledge in a database. When an user asks a question, we retrieve relevant data from DB, we augment this knowledge to the original question and ask the LLM to do the thing it does best which is to generate text based on the question and the knowledge. 
 
-Basically we are slipping a cheat slip to LLM.
-<img width="940" height="583" alt="image" src="https://github.com/user-attachments/assets/db2c5790-7984-4efc-ac2c-390018bd5594" />
+Basically we are slipping a cheat slip to LLM.<br>
+<img width="20%" height="20%" alt="image" src="https://github.com/user-attachments/assets/db2c5790-7984-4efc-ac2c-390018bd5594" />
 
 
 ## Topics
