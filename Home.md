@@ -1,6 +1,6 @@
 # Retrieval-Augmented Generation (RAG)
-
-__Quick Disclaimer:__ This document focuses on RAG, an important technique for AI chatbot models that help LLMs generate relevant and up-to-date content. I intentionally oversimplify the RAG system to establish a foundational understanding. In future sessions, we will explore each topic in great detail. 
+> [!NOTE]
+> This document focuses on RAG, an important technique for AI chatbot models that help LLMs generate relevant and up-to-date content. I intentionally oversimplify the RAG system to establish a foundational understanding. In future sessions, we will explore each topic in great detail. 
 
 Large Language Model (LLM) are backbone of 🤖 AI Chatbot that can answer questions and have conversation in natural language. But LLM are just like a grad student will immediately stop learning the moment it graduates Training mode. 
 
