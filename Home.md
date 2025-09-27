@@ -12,7 +12,7 @@ LLMs operates in 3 fundamental modes: Training, Inference and Fine-Tuning.
 
 3. __Fine-Tuning Mode:__ This is the process of taking a pre-trained LLM (like LLaMA) and further training it on a smaller, highly focused dataset. This process doesn't teach the foundational model brand-new concepts; instead, it refines its behavior, style, and tone. 
 
-But retraining a LLM is expensive and requires significant time, compute, and expert data engineers. There are methods such as LoRA (Low-Rank Adaptation) where we inject small trainable adapters into the model and only train the adapter reducing the cost compared to full LLM fine-tuning but its still significantly expensive to continuously training adapters and keeping LLM up-to-date with forever-changing world.
+But retraining a LLM is expensive and requires significant time, compute, and expert data engineers. There are methods such as LoRA (Low-Rank Adaptation) where we inject small trainable adapters into the model and only train the adapter reducing the cost compared to fine-tuning a full LLM but its still significantly expensive to continuously training adapters and keeping LLM up-to-date with forever-changing world.
 
 
 __Challenge:__ How do we make an LLM smart about specific details without constantly retraining it?<br>
