@@ -2,7 +2,7 @@
 > [!NOTE]
 > This document focuses on RAG, an important technique for AI chatbot models that help LLMs generate relevant and up-to-date content. I intentionally oversimplify the RAG system to establish a foundational understanding. In future sessions, we will explore each topic in great detail. 
 
-__Large Language Model (LLM)__ are backbone of 🤖 AI Chatbot that can answer questions and have conversation in natural language. But LLM are just like a grad student will immediately stop learning the moment it graduates Training mode. 
+__Large Language Model (LLM)__ are backbone of 🤖 AI Chatbot that can answer questions and have conversation in natural language. But just like a grad student, LLMs stop learning immediately after they graduate Training mode. 
 
 LLMs operates in 3 fundamental modes: Training, Inference and Fine-Tuning.
 
