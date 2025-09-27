@@ -12,9 +12,9 @@ __Quick Disclaimer:__ This document focuses on RAG, and important technique for 
 3. [Vector Database](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/3.-Vector-Database)
 4. [Chat Memory](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/4.-Chat-Memory)
 5. [Prompt Engineering](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/5.-Prompt-Engineering)
-6. [RAG System Design](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/6.-RAG-System-Design)
-7. [Infrastructure Setup](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/7.-Infrastructure-Setup)
-8. [Future Enhancements](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/8.-Future-Enhancements)
+6. [System Design](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/6.-System-Design)
+7. [Infrastructure Setup](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/7.-Infrastructure)
+8. [Next](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/8.-Next)
 
 __AI Chatbot Demo:__
 
