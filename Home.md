@@ -29,8 +29,7 @@ Basically we are slipping a cheat slip to LLM.<br>
 4. [Chat Memory](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/4.-Chat-Memory)
 5. [Prompt Engineering](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/5.-Prompt-Engineering)
 6. [System Design](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/6.-System-Design)
-7. [Infrastructure](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/7.-Infrastructure)
-8. [Next!!](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/8.-Next!!)
+7. [Next!!](https://github.com/RavikanthEragapati/LLaMA-SpringAI-RAG/wiki/8.-Next!!)
 
 __AI Chatbot Demo:__
 
