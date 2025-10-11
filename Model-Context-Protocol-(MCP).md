@@ -1,1 +1,1 @@
-Model Context Protocol (MCP)
+O it in my other code Repo Wiki, please visit [Model Context Protocol](https://github.com/RavikanthEragapati/mybuz-mcp-server/wiki#model-context-protocol-mcp)
