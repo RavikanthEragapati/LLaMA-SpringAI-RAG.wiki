@@ -17,7 +17,7 @@ Without this simple protocol in place both parties might try to transmit and the
 * If segments are lost or corrupted, TCP will retransmit them.
 * TCP ensures that data arrives in order and without duplication.
 
-![image](https://github.discoverfinancial.com/keragap/LLaMA-SpringAI-RAG/assets/24700/763f0ab8-63b1-40ce-9f9d-cb41afb3a97d)
+![image](https://hpbn.co/assets/diagrams/030c9cc04270134bf2ca3f324980d2bc.svg)
 
 
 __Example:__
@@ -30,15 +30,14 @@ When you load a website, your browser and the server use TCP to ensure all parts
 * MCP defines message formats, context handling, and negotiation rules for model serving and inference.
 * It ensures that both sender and receiver understand the model's requirements, inputs, and outputs.
 
-![image](https://github.discoverfinancial.com/keragap/LLaMA-SpringAI-RAG/assets/24700/a0d8240e-f147-4559-a1ef-7776794d5606)
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/80ddabd9-a1c8-484d-81b3-ace61a958fbb" />
 
 
 __Example:__
 A client requests inference from a model server using MCP, providing context (like user preferences or environment data). The server responds with predictions, ensuring both sides interpret the data consistently.
 
 
-
-
+---
 
 
 Please see my other code Repo Wiki, please visit [Model Context Protocol](https://github.com/RavikanthEragapati/mybuz-mcp-server/wiki#model-context-protocol-mcp)
