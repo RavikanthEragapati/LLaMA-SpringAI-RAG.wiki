@@ -6,6 +6,7 @@ I also am running claude-code locally connecting it to Ollama endpoint. I will a
 ```cmd
 ollama pull gemma4:e4b
 ollama pull embeddinggemma-2:270m
+ollama pull laya
 ```
 
 
@@ -65,4 +66,25 @@ curl --location 'http://localhost:11434/api/chat' \
   "stream": false 
 }'
 
+```
+
+# Testing Laya model alternative open-weights model to the famous JEV closed-weights model
+
+```cmd
+curl http://localhost:11434/v1/systemone \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "laya",
+    "state": "Hello World",
+    "questions": {
+      "says_hello": {
+        "type": "noul",
+        "instructions": "Does the state text contain a greeting?",
+        "criteria": {
+          "true": "The state text contains a greeting.",
+          "false": "The state text does not contain a greeting."
+        }
+      }
+    }
+  }'
 ```
