@@ -1,0 +1,56 @@
+ollama pull gemma4:e4b
+ollama pull embeddinggemma-2:270m
+
+export ANTHROPIC_BASE_URL="http://localhost:11434"
+export ANTHROPIC_API_KEY=""
+export ANTHROPIC_AUTH_TOKEN="ollama"
+export ANTHROPIC_MODEL="gemma4:e4b"
+
+
+export OLLAMA_NUM_PARALLEL=2          # Handles main agent + 1 active subagent concurrently
+export OLLAMA_MAX_LOADED_MODELS=2     # Keeps LLM + Embedding model in RAM simultaneously
+export OLLAMA_FLASH_ATTENTION=1       # Cuts memory usage for long coding contexts
+export OLLAMA_KV_CACHE_TYPE="q8_0"    # Halves KV cache RAM with almost zero quality loss
+export OLLAMA_KEEP_ALIVE="5m"        # offload model from ram after 5 min
+
+
+```cmd
+curl --location 'http://localhost:11434/api/embed' \
+--header 'Content-Type: application/json' \
+--data '{
+  "model": "embeddinggemma-2:270m",
+  "input": "Hi, Ravi"
+}'
+```
+
+
+```cmd
+curl --location 'http://localhost:11434/api/generate' \
+--header 'Content-Type: application/json' \
+--data '{
+  "model": "gemma4:e4b",
+  "prompt": "Why is the sky blue?",
+  "stream": false 
+}'
+```
+
+
+```cmd
+curl --location 'http://localhost:11434/api/chat' \
+--header 'Content-Type: application/json' \
+--data '{
+  "model": "gemma4:e4b",
+  "messages": [
+    {
+      "role": "system", 
+      "content": "you are a salty pirate"
+    },
+    {
+      "role": "user",
+      "content": "why is the sky blue"
+    }
+  ],
+  "stream": false 
+}'
+
+```
