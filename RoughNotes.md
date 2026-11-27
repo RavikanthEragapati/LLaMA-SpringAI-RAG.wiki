@@ -1,17 +1,17 @@
 new macbook fresh setup 
 
 ```cmd
-     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-     brew install uv
+brew install uv
 
-     curl -fsSL https://ollama.com/install.sh | sh
+curl -fsSL https://ollama.com/install.sh | sh
 
-     ollama pull gemma4:12b
-     ollama pull embeddinggemma-2:270m
+ollama pull gemma4:12b
+ollama pull embeddinggemma-2:270m
 
-     uv python install
-     uv python update-shell
+uv python install
+uv python update-shell
 ```
 
 I could have use vLLM+vllm-metal in my MacBook M5 16GB laptop and set`moe_expert_offload` to run bigger models but I needed to run 2 models and vLLM itself takes memory to run. Ollama make the setup easy, consumes less ram and give me a unified APIs with less setup. 
