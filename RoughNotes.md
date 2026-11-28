@@ -24,6 +24,25 @@ export CPPFLAGS=-I/opt/homebrew/opt/openjdk@21/include
 
 
 ```
+Commands to measure Ollama performance 
+
+```cmd
+ollama run gemma4:12b --verbose
+...
+total duration:       20.514447208s
+load duration:        1.591958ms
+prompt eval count:    717 token(s)
+prompt eval cached:   28 token(s)
+prompt eval duration: 826.545458ms
+prompt eval rate:     833.59 tokens/s
+eval count:           1388 token(s)
+eval duration:        19.677415458s
+eval rate:            70.54 tokens/s
+
+ollama ps
+NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL               
+gemma4:12b    c7597fc90b86    8.6 GB    100% GPU     65536      mlx       29 minutes from now    
+```
 
 I could have use vLLM+vllm-metal in my MacBook M5 16GB laptop and set`moe_expert_offload` to run bigger models but I needed to run 2 models and vLLM itself takes memory to run. Ollama make the setup easy, consumes less ram and give me a unified APIs with less setup. 
 
