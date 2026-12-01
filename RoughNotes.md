@@ -134,3 +134,13 @@ curl http://localhost:11434/v1/systemone \
     }
   }'
 ```
+
+---
+
+I ran qwen3.8:27b on macbook pro M5 pro 24GB RAM and it failed with an outOfMemory error...
+
+**Error:**
+
+```cmd
+!Error: mlx runner failed: panic: mlx: [METAL] Command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory). at /Users/runner/work/ollama/ollama/build/darwin-sources/_deps/mlx-c-src/mlx/c/transforms.cpp:15
+```
