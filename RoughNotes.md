@@ -146,3 +146,28 @@ I ran qwen3.8:27b on macbook pro M5 pro 24GB RAM and it failed with an outOfMemo
 ```
 
 but here is the trade-off, I could have gone for M6 32GB RAM so i can run a bigger 18GB model like qwen3.8:27b but M6 memory bandwidth is 1/3 the speed as M5 pro which mean the token generation speed is cut down drastically - trade off bigger model vs faster. <- I choose to go with smaller model - faster RAM bandwidth.
+
+---
+
+To reduce the context - we can remove unnecessary built-in tools from Claude settings.json so it doesn't send the tools list and tool usage instructions which can same around 3K tokens. 
+
+```json
+{
+  "theme": "dark",
+  "env": {
+	"CLAUDE_CODE_MAX_CONTEXT_TOKENS": "65536",
+	"CLAUDE_CODE_DISABLE_BUNDLED_SKILLS": "1",
+	"CLAUDE_CODE_ATTRIBUTION_HEADER": "0",
+	"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+    },
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "NotebookEdit",
+      "TodoWrite",
+      "Task"
+    ]
+  }
+}
+```
