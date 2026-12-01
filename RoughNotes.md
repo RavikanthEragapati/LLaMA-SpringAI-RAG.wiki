@@ -144,3 +144,5 @@ I ran qwen3.8:27b on macbook pro M5 pro 24GB RAM and it failed with an outOfMemo
 ```cmd
 !Error: mlx runner failed: panic: mlx: [METAL] Command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory). at /Users/runner/work/ollama/ollama/build/darwin-sources/_deps/mlx-c-src/mlx/c/transforms.cpp:15
 ```
+
+but here is the trade-off, I could have gone for M6 32GB RAM so i can run a bigger 18GB model like qwen3.8:27b but M6 memory bandwidth is 1/3 the speed as M5 pro which mean the token generation speed is cut down drastically - trade off bigger model vs faster. <- I choose to go with smaller model - faster RAM bandwidth.
